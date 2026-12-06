@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yibuddy · iPad apps for young children</title>
+<link rel="icon" href="doodle/icon.png">
+<style>
+* { box-sizing:border-box; }
+body { margin:0; background:#FFF6E9; color:#2B2540; font:17px/1.6 -apple-system, "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", "Tamil Sangam MN", sans-serif; }
+main { max-width:880px; margin:0 auto; padding:24px 24px 64px; }
+.langs { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-bottom:32px; }
+.langs button { font:inherit; font-size:14px; color:#5E5670; background:none; border:1px solid #E8DCC8; border-radius:999px; padding:3px 12px; cursor:pointer; }
+.langs button.on { background:#2B2540; color:#fff; border-color:#2B2540; }
+header { text-align:center; margin-bottom:40px; }
+.logo { margin:0 0 12px; line-height:0; }
+.logo img { width:300px; max-width:80%; }
+.tagline { font-size:20px; color:#5E5670; margin:0; }
+.app { background:#fff; border:1px solid #F0E4D0; border-radius:28px; padding:28px; box-shadow:0 12px 32px rgba(43,37,64,.06); }
+.head { display:flex; gap:20px; align-items:center; margin-bottom:12px; }
+.icon { width:96px; height:96px; border-radius:22px; box-shadow:0 4px 12px rgba(43,37,64,.15); flex:none; }
+h2 { font:800 28px/1.2 ui-rounded, -apple-system, sans-serif; margin:0 0 8px; }
+.tags { display:flex; flex-wrap:wrap; gap:8px; }
+.tag { font-size:14px; font-weight:700; padding:4px 12px; border-radius:999px; }
+.shots { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:20px 0; }
+.shots img { width:100%; border-radius:14px; border:1px solid #F0E4D0; display:block; }
+.buttons { display:flex; flex-wrap:wrap; gap:12px; }
+.btn { background:#FF6B4A; color:#fff; font-weight:700; padding:10px 20px; border-radius:999px; text-decoration:none; }
+.btn.ghost { background:#fff; color:#E2512F; border:2px solid #FFD2C4; }
+.soon { text-align:center; color:#8A8199; border:2px dashed #E8DCC8; border-radius:28px; padding:22px; margin-top:24px; }
+footer { text-align:center; color:#5E5670; margin-top:40px; font-size:15px; }
+footer a { color:#E2512F; text-decoration:none; }
+@media (max-width:560px) { .shots { grid-template-columns:1fr; } .icon { width:72px; height:72px; border-radius:16px; } }
+</style></head><body><main>
+<nav class="langs"><button data-lang="en">English</button><button data-lang="zh">华文</button><button data-lang="ms">Bahasa Melayu</button><button data-lang="ta">தமிழ்</button><button data-lang="ja">日本語</button><button data-lang="ko">한국어</button></nav>
+<header><h1 class="logo"><img src="logo.png" alt="Yibuddy"></h1>
+<p class="tagline"><span data-t="tagline">iPad apps for young children</span></p></header>
+<article class="app">
+<div class="head"><img class="icon" src="doodle/icon.png" alt="">
+<div><h2>Yibuddy Doodle</h2><div class="tags"><span class="tag" style="background:#EEF5FF;color:#1A4FAD"><span data-t="doodle.tag0">Trace</span></span><span class="tag" style="background:#EAF8F1;color:#137A52"><span data-t="doodle.tag1">Colour</span></span><span class="tag" style="background:#FFF1E8;color:#B8361A"><span data-t="doodle.tag2">Draw</span></span></div></div></div>
+<p><span data-t="doodle.desc">Trace letters, numbers and words, colour pictures and draw freely. Offline, no ads, no data collected.</span></p>
+<div class="shots"><img src="doodle/trace-en.jpg" alt="Yibuddy Doodle" data-src="doodle/trace-{lang}.jpg"><img src="doodle/shot-colour.jpg" alt="Yibuddy Doodle"></div>
+<div class="buttons"><a class="btn" data-href="doodle/" href="doodle/"><span data-t="support">Support</span></a>
+<a class="btn ghost" data-href="doodle/privacy.html" href="doodle/privacy.html"><span data-t="privacy">Privacy Policy</span></a></div>
+</article>
+<div class="soon"><span data-t="soon">More apps coming soon</span></div>
+<footer><span data-t="contact">Contact</span>: <a href="mailto:yibuddy.sg@gmail.com">yibuddy.sg@gmail.com</a><br>© 2026 Yibuddy</footer>
+</main>
+<script>
+const T = {"tagline": {"en": "iPad apps for young children", "zh": "给小朋友的 iPad App", "ms": "Aplikasi iPad untuk kanak-kanak kecil", "ta": "சிறு குழந்தைகளுக்கான iPad App-கள்", "ja": "小さな子どものための iPad アプリ", "ko": "어린아이를 위한 iPad 앱"}, "support": {"en": "Support", "zh": "技术支持", "ms": "Sokongan", "ta": "உதவி", "ja": "サポート", "ko": "고객 지원"}, "privacy": {"en": "Privacy Policy", "zh": "隐私政策", "ms": "Dasar Privasi", "ta": "தனியுரிமைக் கொள்கை", "ja": "プライバシーポリシー", "ko": "개인정보 처리방침"}, "soon": {"en": "More apps coming soon", "zh": "更多 App 即将推出", "ms": "Lebih banyak aplikasi akan datang", "ta": "மேலும் App-கள் விரைவில்", "ja": "新しいアプリも準備中です", "ko": "더 많은 앱이 곧 나옵니다"}, "contact": {"en": "Contact", "zh": "联系", "ms": "Hubungi", "ta": "தொடர்புக்கு", "ja": "お問い合わせ", "ko": "문의"}, "doodle.desc": {"en": "Trace letters, numbers and words, colour pictures and draw freely. Offline, no ads, no data collected.", "zh": "描红写字、给图画填颜色、自由画画。不用联网，没有广告，不收集数据。", "ms": "Tulis huruf, nombor dan perkataan, warnakan gambar dan lukis bebas. Tanpa internet, tiada iklan, tiada data dikumpul.", "ta": "எழுத்துகள், எண்கள், சொற்களை எழுதிப் பழகலாம், படங்களுக்கு வண்ணம் தீட்டலாம், சுதந்திரமாக வரையலாம். இணையம் தேவையில்லை, விளம்பரங்கள் இல்லை, தரவு சேகரிப்பு இல்லை.", "ja": "文字・数字・ことばのなぞり書き、ぬりえ、自由なおえかき。インターネット不要、広告なし、データ収集なし。", "ko": "글자, 숫자, 단어 따라 쓰기, 색칠하기, 자유롭게 그리기. 인터넷이 필요 없고 광고와 데이터 수집이 없습니다."}, "doodle.tag0": {"en": "Trace", "zh": "描红", "ms": "Tulis", "ta": "எழுது", "ja": "なぞりがき", "ko": "따라 쓰기"}, "doodle.tag1": {"en": "Colour", "zh": "填色", "ms": "Mewarna", "ta": "வண்ணம்", "ja": "ぬりえ", "ko": "색칠하기"}, "doodle.tag2": {"en": "Draw", "zh": "画画", "ms": "Lukis", "ta": "வரை", "ja": "おえかき", "ko": "그리기"}};
+const codes = ["en", "zh", "ms", "ta", "ja", "ko"];
+function show(lang) {
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(e => e.textContent = T[e.dataset.t][lang]);
+  document.querySelectorAll("[data-src]").forEach(e => e.src = e.dataset.src.replace("{lang}", lang));
+  document.querySelectorAll("[data-href]").forEach(e => e.href = e.dataset.href + "#" + lang);
+  document.querySelectorAll("[data-lang]").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
+  try { localStorage.setItem("lang", lang); } catch (e) {}
+}
+document.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => show(b.dataset.lang));
+let saved = null; try { saved = localStorage.getItem("lang"); } catch (e) {}
+const guess = (navigator.languages || [navigator.language]).map(l => l.slice(0, 2)).find(l => codes.includes(l));
+show(codes.includes(saved) ? saved : guess || "en");
+</script></body></html>
